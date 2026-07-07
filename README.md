@@ -6,9 +6,9 @@
 ##Etude de modèles classiques (Random Forest, Régression Logistique)  
 ##hyperparametres avec GridSearchCV  
 ##modèles évalués et optimisés avec SMOTE  
-##matrices de confusion (faux/vrais négatifs/positifs), courbes ROC-AUC, Precision-Rappel
+##matrices de confusion (faux/vrais négatifs/positifs), courbes ROC-AUC, Precision-Rappel  
 ##diagrammes SHAP (Beeswarm, Waterfall)  
   
-#technique:
+#technique:  
 #Python>=3.9  
 #bibliothèques: imblearn,numpy, matplotlib, pandas, scikit-learn, scipy, seaborn, shap
